@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>BasketMonk</title>
+<meta name="description" content="BasketMonk is a multiplayer VR basketball game for Meta Quest by Ghostz Productions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap">
+<a class="brand" href="index.html"><img src="img/icon.png" alt="">BasketMonk</a>
+<nav aria-label="Main"><a href="#play">The game</a><a href="#gyms">Gyms</a><a href="#rules">Community</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero"><img src="img/hero.jpg" width="2200" height="1238" alt="A BasketMonk monkey dunking in the arena, with the Basket Monks logo"></div>
+<div class="pitch"><div class="wrap"><h1>Swing in. Ball out.</h1><p>VR basketball for Meta Quest 2, 3 and 3S</p></div></div>
+
+<section id="play"><div class="wrap">
+<h2>Monkey arms, real hoops</h2>
+<p class="lead">BasketMonk is a multiplayer basketball game where you move by pushing off the floor with your arms. There are no joysticks to learn. If you can reach it, you can climb to it.</p>
+<div class="plays"><div class="play"><h3>Shoot and dunk</h3><p>Grab the ball with your own hands. Dribble it, lay it up, pull up from midrange, hit the three or hang on the rim after a dunk. Every make earns XP.</p></div><div class="play"><h3>Real games</h3><p>Run 1v1 through 5v5. A referee handles the shot clock, traveling, fouls and free throws, and the gym owner picks which rules are on.</p></div><div class="play"><h3>An AI teammate</h3><p>No one around? Your AI passes, shoots, sets you up for the finish or plays you one on one.</p></div><div class="play"><h3>Talk on the court</h3><p>Voice chat is built in, and your monkey&rsquo;s mouth moves when you talk.</p></div></div>
+</div></section>
+
+<section class="court" id="gyms"><div class="wrap">
+<h2>Your gym, your run</h2>
+<p class="lead">Open a gym from the hub, make it public or private, and fill it with up to 15 players. Meta friends can drop straight in. The owner chooses the map, the game and the rules.</p>
+<div class="maps"><figure><img src="img/map_Street.jpg" alt="The Street court" loading="lazy"><figcaption>Street</figcaption></figure><figure><img src="img/map_Rooftop.jpg" alt="The Rooftop court" loading="lazy"><figcaption>Rooftop</figcaption></figure><figure><img src="img/map_Beach.jpg" alt="The Beach court" loading="lazy"><figcaption>Beach</figcaption></figure><figure><img src="img/map_Jungle.jpg" alt="The Jungle court" loading="lazy"><figcaption>Jungle</figcaption></figure></div>
+</div></section>
+
+<section id="locker"><div class="wrap">
+<h2>The locker room</h2>
+<p class="lead">Earn Buckets by playing, then spend them on jerseys, shorts and ball skins. Your level and stats follow you from gym to gym.</p>
+<div class="gear"><figure><img src="img/jersey_white.png" alt="Home White" loading="lazy"><figcaption>Home White</figcaption></figure><figure><img src="img/jersey_red.png" alt="Road Red" loading="lazy"><figcaption>Road Red</figcaption></figure><figure><img src="img/jersey_black.png" alt="Night Black" loading="lazy"><figcaption>Night Black</figcaption></figure><figure><img src="img/jersey_jungle.png" alt="Jungle" loading="lazy"><figcaption>Jungle</figcaption></figure><figure><img src="img/jersey_stump.png" alt="Stump" loading="lazy"><figcaption>Stump</figcaption></figure><figure><img src="img/jersey_sunset.png" alt="Sunset" loading="lazy"><figcaption>Sunset</figcaption></figure><figure><img src="img/ball_classic.png" alt="Classic ball" loading="lazy"><figcaption>Classic ball</figcaption></figure><figure><img src="img/ball_street.png" alt="Street ball" loading="lazy"><figcaption>Street ball</figcaption></figure><figure><img src="img/ball_tricolor.png" alt="Tricolor ball" loading="lazy"><figcaption>Tricolor ball</figcaption></figure><figure><img src="img/ball_blackout.png" alt="Blackout ball" loading="lazy"><figcaption>Blackout ball</figcaption></figure></div>
+</div></section>
+
+<section class="court" id="rules"><div class="wrap">
+<h2>Keep it a good run</h2>
+<p class="lead">Kids and adults share these courts.</p>
+<ul class="rules">
+<li>No hate speech, harassment, bullying or threats.</li>
+<li>No sexual content or behavior, ever.</li>
+<li>No cheating, modded clients or exploiting bugs.</li>
+<li>Do not share anyone&rsquo;s personal information, including your own.</li>
+<li>Do not pretend to be staff.</li>
+</ul>
+<p>You can mute or report any player from the gym menu. Breaking these rules can get you kicked, timed out or banned.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact Ghostz Productions</h2>
+<p class="lead">Bug reports, ban appeals, privacy requests, press and creator questions all go to the same inbox. Include your in-game name.</p>
+<div class="mail"><a href="mailto:ghostzproductions.studio@gmail.com">ghostzproductions.studio@gmail.com</a>
+<button type="button" id="copy">Copy email</button></div>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  function fallback() { var r = document.createRange(); r.selectNode(b.previousElementSibling); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected, now copy'; }
+  if (!navigator.clipboard) return fallback();
+  navigator.clipboard.writeText('ghostzproductions.studio@gmail.com').then(function () { b.textContent = 'Copied'; }, fallback);
+});
+</script>
+</div></section>
+</main>
+<footer><div class="wrap">
+<img src="img/logo.jpg" alt="Basket Monks logo">
+<nav aria-label="Legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="copyright.html">Copyright Policy</a></nav>
+<p>&copy; 2026 Ghostz Productions. BasketMonk is an independent game. It is not affiliated with, sponsored by or endorsed by Meta. Meta Quest is a trademark of Meta Platforms Technologies, LLC.</p>
+</div></footer>
+</body></html>

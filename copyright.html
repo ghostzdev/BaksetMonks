@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BasketMonk Copyright Policy</title>
+<meta name="description" content="Copyright Policy for BasketMonk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/icon.png">
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img src="img/icon.png" alt="">BasketMonk</a>
+<nav aria-label="Main"><a href="index.html#play">The game</a><a href="index.html#gyms">Gyms</a><a href="index.html#rules">Community</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+<main><section><div class="wrap doc">
+<h1>Copyright Policy</h1><p class="date">Last updated December 25, 2026</p>
+
+<p>BasketMonk, including its name, logo, characters, art, models, code, audio and this website, belongs to Ghostz Productions or its licensors and is protected by copyright and trademark law.</p>
+<h2>Videos, streams and fan art</h2>
+<p>You are welcome to record, stream and post BasketMonk, including on monetized channels, and to make non-commercial fan art. Make clear your content is not official, do not sell our assets, and do not use our name or logo to suggest we endorse you. We can withdraw this permission for content that is hateful, sexual or harmful.</p>
+<h2>What you may not do</h2>
+<ul>
+<li>Copy or redistribute the game or its files.</li>
+<li>Extract and reuse our models, textures, sounds or code.</li>
+<li>Publish clones or sell merchandise using our characters or logo without written permission.</li>
+</ul>
+<h2>Reporting infringement</h2>
+<p>If you believe something in BasketMonk or on this site infringes your copyright, email ghostzproductions.studio@gmail.com with:</p>
+<ul>
+<li>your name and contact details;</li>
+<li>the work you own and where the material appears;</li>
+<li>a statement that you believe in good faith the use is not authorized;</li>
+<li>a statement, under penalty of perjury, that your notice is accurate and that you are the owner or may act for the owner;</li>
+<li>your physical or electronic signature.</li>
+</ul>
+<h2>Counter-notices</h2>
+<p>If your material was removed by mistake, email us your details, what was removed and where, a statement under penalty of perjury that you believe in good faith it was a mistake or misidentification, your consent to the appropriate court&rsquo;s jurisdiction and your signature.</p>
+<h2>Repeat infringers</h2>
+<p>We may end access for people who infringe repeatedly.</p>
+
+<h2>Contact</h2>
+<p>Ghostz Productions</p>
+<div class="mail"><a href="mailto:ghostzproductions.studio@gmail.com">ghostzproductions.studio@gmail.com</a>
+<button type="button" id="copy">Copy email</button></div>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  function fallback() { var r = document.createRange(); r.selectNode(b.previousElementSibling); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected, now copy'; }
+  if (!navigator.clipboard) return fallback();
+  navigator.clipboard.writeText('ghostzproductions.studio@gmail.com').then(function () { b.textContent = 'Copied'; }, fallback);
+});
+</script>
+</div></section></main>
+<footer><div class="wrap">
+<img src="img/logo.jpg" alt="Basket Monks logo">
+<nav aria-label="Legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="copyright.html">Copyright Policy</a></nav>
+<p>&copy; 2026 Ghostz Productions. BasketMonk is an independent game. It is not affiliated with, sponsored by or endorsed by Meta. Meta Quest is a trademark of Meta Platforms Technologies, LLC.</p>
+</div></footer>
+</body>
+</html>

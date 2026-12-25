@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BasketMonk Terms of Service</title>
+<meta name="description" content="Terms of Service for BasketMonk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/icon.png">
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img src="img/icon.png" alt="">BasketMonk</a>
+<nav aria-label="Main"><a href="index.html#play">The game</a><a href="index.html#gyms">Gyms</a><a href="index.html#rules">Community</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+<main><section><div class="wrap doc">
+<h1>Terms of Service</h1><p class="date">Last updated December 25, 2026</p>
+
+<p>These terms are an agreement between you and Ghostz Productions (&ldquo;we&rdquo;) about the game BasketMonk and this website. By playing or using them you accept these terms. If you do not accept them, do not play.</p>
+<h2>Who can play</h2>
+<p>You must meet the age rules of your Meta account and headset. If you are under 18, a parent or guardian must agree to these terms for you. Children under 13 may play only with a parent-managed Meta account and a parent&rsquo;s permission.</p>
+<h2>Your account</h2>
+<p>The game creates an account for you automatically and shows your Meta or in-game name to other players. You are responsible for what happens on your account. Do not sell, trade or share it.</p>
+<h2>License</h2>
+<p>We give you a personal, limited, non-transferable, revocable license to play BasketMonk for fun. You may not copy, sell, modify, reverse engineer or redistribute the game, except where the law says you may.</p>
+<h2>Conduct</h2>
+<p>You must not:</p>
+<ul>
+<li>harass, bully, threaten or use hate speech against anyone;</li>
+<li>share sexual, violent or illegal content;</li>
+<li>cheat, use mods or third-party tools, exploit bugs or interfere with servers;</li>
+<li>impersonate other players or staff, or ask others for personal information;</li>
+<li>use the game to advertise or scam.</li>
+</ul>
+<h2>Moderation</h2>
+<p>Gym owners may be able to remove players from their gym. Our staff can kick, time out or ban accounts, and can remove items or currency obtained unfairly. We may act without warning when needed to protect players. To appeal, email us with your in-game name.</p>
+<h2>Virtual items and Buckets</h2>
+<p>Buckets, jerseys, ball skins, tags and other items exist only inside the game. They have no cash value, cannot be exchanged for money and cannot be transferred. You receive a license to use them, not ownership. We may change, rebalance or remove items. If paid items are added later, the store&rsquo;s purchase and refund terms will also apply.</p>
+<h2>Staying safe in VR</h2>
+<p>Clear your play space, use your headset&rsquo;s boundary, wear your wrist straps and take breaks. You swing your arms a lot in this game. Stop if you feel unwell, dizzy or uncomfortable, and follow the health and safety warnings from your headset maker.</p>
+<h2>Changes and availability</h2>
+<p>The game is provided &ldquo;as is&rdquo;. We can update, pause or end it, and we do not promise it will always be online or free of bugs.</p>
+<h2>Liability</h2>
+<p>To the extent the law allows, we make no warranties and are not liable for indirect or consequential losses, lost data or lost virtual items, or injury caused by ignoring safety guidance. Nothing here limits rights that the law does not let us limit.</p>
+<h2>Ending these terms</h2>
+<p>You can stop playing at any time. We can suspend or end your access if you break these terms.</p>
+<h2>Changes to these terms</h2>
+<p>We may update these terms and will change the date above. Continuing to play after an update means you accept it.</p>
+
+<h2>Contact</h2>
+<p>Ghostz Productions</p>
+<div class="mail"><a href="mailto:ghostzproductions.studio@gmail.com">ghostzproductions.studio@gmail.com</a>
+<button type="button" id="copy">Copy email</button></div>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  function fallback() { var r = document.createRange(); r.selectNode(b.previousElementSibling); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected, now copy'; }
+  if (!navigator.clipboard) return fallback();
+  navigator.clipboard.writeText('ghostzproductions.studio@gmail.com').then(function () { b.textContent = 'Copied'; }, fallback);
+});
+</script>
+</div></section></main>
+<footer><div class="wrap">
+<img src="img/logo.jpg" alt="Basket Monks logo">
+<nav aria-label="Legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="copyright.html">Copyright Policy</a></nav>
+<p>&copy; 2026 Ghostz Productions. BasketMonk is an independent game. It is not affiliated with, sponsored by or endorsed by Meta. Meta Quest is a trademark of Meta Platforms Technologies, LLC.</p>
+</div></footer>
+</body>
+</html>

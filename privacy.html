@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BasketMonk Privacy Policy</title>
+<meta name="description" content="Privacy Policy for BasketMonk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/icon.png">
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img src="img/icon.png" alt="">BasketMonk</a>
+<nav aria-label="Main"><a href="index.html#play">The game</a><a href="index.html#gyms">Gyms</a><a href="index.html#rules">Community</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+<main><section><div class="wrap doc">
+<h1>Privacy Policy</h1><p class="date">Last updated December 25, 2026</p>
+
+<p>This policy explains what Ghostz Productions collects when you play BasketMonk, why, and what you can do about it.</p>
+<h2>What we collect</h2>
+<ul>
+<li><b>Account details:</b> a device-based sign-in ID, a PlayFab player ID, your display name, and your Meta user ID and username.</li>
+<li><b>Meta profile and friends:</b> your profile photo, friends who play, your online status and invites, so you can see and join each other.</li>
+<li><b>Game progress:</b> XP, level, stats, Buckets, items owned and worn, and your jersey number.</li>
+<li><b>Play data:</b> the gym you are in and your headset and hand positions, sent live so others can see you move.</li>
+<li><b>Voice:</b> microphone audio is sent live to other players in your gym. We do not record or store it.</li>
+<li><b>Safety data:</b> reports you send or that are sent about you, and records of kicks, timeouts and bans. A device integrity check may be used to block tampered copies.</li>
+<li><b>Email:</b> whatever you send us if you contact us.</li>
+</ul>
+<p>Your settings, such as hand angle and assists, are saved on your headset. We do not show ads and we do not sell your personal information.</p>
+<h2>Why we use it</h2>
+<p>To sign you in, run multiplayer, save progress, show names and avatars, keep players safe, stop cheating and fix problems.</p>
+<h2>Who processes it for us</h2>
+<ul>
+<li><b>Microsoft PlayFab</b> for accounts, saves, currency, reports and bans.</li>
+<li><b>Photon (Exit Games)</b> for multiplayer and voice.</li>
+<li><b>Meta</b> for your identity, friends, invites and the platform the game runs on.</li>
+</ul>
+<p>Each has its own privacy policy. Their servers may be outside your country. We may also disclose information when the law requires it or to protect someone&rsquo;s safety.</p>
+<h2>What other players can see</h2>
+<p>Your name, avatar, outfit, level, points, tag and voice, and your gym if it is public.</p>
+<h2>How long we keep it</h2>
+<p>We keep account and progress data while your account exists, or until you ask us to delete it. We may keep moderation records longer so that bans still work.</p>
+<h2>Your choices and rights</h2>
+<p>You can turn off the microphone in your headset settings, mute other players and make your gym private. You can ask us for a copy of your data, to correct it or to delete it by emailing us with your in-game name. Depending on where you live, you may have more rights, including the right to complain to a data protection authority.</p>
+<h2>Children</h2>
+<p>We do not knowingly collect personal information from children under 13 without a parent&rsquo;s consent. Parents can email us to review or delete their child&rsquo;s information or to stop further collection.</p>
+<h2>Website</h2>
+<p>This website has no accounts, ads or analytics of ours. It loads fonts from Google Fonts, and the company hosting it may keep standard server logs.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we will post the new version here with a new date.</p>
+
+<h2>Contact</h2>
+<p>Ghostz Productions</p>
+<div class="mail"><a href="mailto:ghostzproductions.studio@gmail.com">ghostzproductions.studio@gmail.com</a>
+<button type="button" id="copy">Copy email</button></div>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  function fallback() { var r = document.createRange(); r.selectNode(b.previousElementSibling); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected, now copy'; }
+  if (!navigator.clipboard) return fallback();
+  navigator.clipboard.writeText('ghostzproductions.studio@gmail.com').then(function () { b.textContent = 'Copied'; }, fallback);
+});
+</script>
+</div></section></main>
+<footer><div class="wrap">
+<img src="img/logo.jpg" alt="Basket Monks logo">
+<nav aria-label="Legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="copyright.html">Copyright Policy</a></nav>
+<p>&copy; 2026 Ghostz Productions. BasketMonk is an independent game. It is not affiliated with, sponsored by or endorsed by Meta. Meta Quest is a trademark of Meta Platforms Technologies, LLC.</p>
+</div></footer>
+</body>
+</html>
